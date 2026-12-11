@@ -14,5 +14,9 @@ This project demonstrates Git and GitHub collaboration through branches, commits
 
 ## Evidence
 
-- docs/evidence/merge-editor.png
-- docs/evidence/terminal-run.png
+### Terminal Screenshot
+![Terminal Run](docs/evidence/terminal-run.png)
+
+### Git Commit History
+![Git Commit History](docs/evidence/git-history.webp)
+
