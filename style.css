@@ -1,39 +1,62 @@
-
-/* Basic styling for Team Innovators */
+/* Styling for Team Innovators */
 
 body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: #f4f7f6;
-    color: #333333;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7f6;
+  color: #333333;
 }
 
 header {
-    background-color: #198754;
-    color: white;
-    text-align: center;
-    padding: 35px 20px;
+  background-color: #198754;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
 }
 
 header h1 {
-    margin: 0;
-    font-size: 32px;
+  margin: 0;
+  font-size: 32px;
 }
 
 header p {
-    font-size: 16px;
+  font-size: 16px;
+}
+
+nav {
+  margin-top: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
 }
 
 main {
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 25px;
-    background-color: white;
-    border-radius: 8px;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
 main h2 {
-    color: #198754;
+  color: #198754;
 }
 
+section {
+  margin-bottom: 30px;
+}
+
+section p {
+  line-height: 1.7;
+}
